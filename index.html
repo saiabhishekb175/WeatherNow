@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WeatherNow | City Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>WeatherNow</h1>
+      <p>Your daily weather companion</p>
+    </header>
+    <section class="search-section">
+      <h2>Search City</h2>
+
+      <form>
+        <label for="city-input">Enter city name</label>
+
+        <input type="text" id="city-input" placeholder="e.g. Bangalore" />
+
+        <button type="submit">Search</button>
+      </form>
+    </section>
+    <section class="Current-Weather">
+      <h2>Current Weather</h2>
+      <div class="weather-card">
+        <h3>Bengaluru, India</h3>
+        <p>Sunny☀️</p>
+        <h1>24°C</h1>
+        <p>Feels like 22°C</p>
+        <p>Humidity: 24%</p>
+        <p>Wind: 5 Km/h</p>
+      </div>
+    </section>
+    <section class="Forecast-section">
+      <h2>7 Day Forecast</h2>
+      <div class="forecast-container">
+        <div class="forecast-card">
+          <h3>Monday</h3>
+          <p>☀️</p>
+          <p>26°C / 18°C</p>
+        </div>
+        <div class="forecast-card">
+          <h3>Tuesday</h3>
+          <p>☀️</p>
+          <p>27°C / 19°C</p>
+        </div>
+        <div class="forecast-card">
+          <h3>Wednesday</h3>
+          <p>🌤️</p>
+          <p>25°C / 18°C</p>
+        </div>
+        <div class="forecast-card">
+          <h3>Thursday</h3>
+          <p>🌧️</p>
+          <p>23°C / 15°C</p>
+        </div>
+        <div class="forecast-card">
+          <h3>Friday</h3>
+          <p>🌤️</p>
+          <p>26°C / 19°C</p>
+        </div>
+        <div class="forecast-card">
+          <h3>Saturday</h3>
+          <p>🌧️</p>
+          <p>24°C / 17°C</p>
+        </div>
+        <div class="forecast-card">
+          <h3>Sunday</h3>
+          <p>🌧️</p>
+          <p>23°C / 17°C</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
