@@ -181,3 +181,15 @@ header p {
     margin: 0 10px;
   }
 }
+@media (max-width: 480px) {
+  .forecast-container {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 15px;
+  }
+
+  .forecast-card {
+    flex: 0 0 140px;
+  }
+}
